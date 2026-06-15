@@ -1,6 +1,8 @@
 # Ronit Jain — Backend Engineer
 
-I build backend systems for fintech — APIs, document pipelines, compliance automation. Currently at AKSSAI ProjExel working on FINAC, a GST compliance and accounting SaaS.
+I build backend systems for fintech — APIs, document pipelines, GST compliance automation. Currently at AKSSAI ProjExel working on **FINAC**, a GST compliance and accounting SaaS.
+
+Lately I'm pushing into AI engineering — RAG, agents, evals — applied to the same fintech problems I already ship for.
 
 ---
 
@@ -14,12 +16,25 @@ I build backend systems for fintech — APIs, document pipelines, compliance aut
 
 ---
 
+### Building now
+
+Open work I'm shipping over the next few weeks — applying AI to fintech workflows I already understand.
+
+- **Artha — Finance AI RAG** — retrieval-augmented Q&A over financial statements and filings. Document chunking, embeddings, citation-grounded answers.
+- **Bank Statement Analyzer — ML layer** — classification on top of the parser: merchant categorization, recurring-charge detection, anomaly flags.
+- **Agents + evals workbench** — LangGraph agents for multi-step finance tasks, with eval harnesses to actually measure regressions instead of vibes.
+
+Follow the repos below if you want to watch this land.
+
+---
+
 ### Stack
 
 ```
 Languages   →  JavaScript (Node.js)  ·  Python  ·  TypeScript  ·  SQL
 Backend     →  Express.js  ·  Flask  ·  REST APIs  ·  WebSockets  ·  Microservices
 Databases   →  PostgreSQL  ·  Redis  ·  MongoDB  ·  MySQL
+AI / Agents →  RAG  ·  LangGraph  ·  embeddings  ·  evals  ·  MCP
 Cloud       →  Microsoft Azure (AZ-900)  ·  AWS (CLF-C02)
 Tools       →  Docker  ·  Prisma  ·  Git  ·  PM2  ·  Apache
 ```
@@ -49,4 +64,4 @@ Microsoft Azure Fundamentals (AZ-900) &nbsp;·&nbsp; AWS Cloud Practitioner (CLF
 
 ---
 
-*Open to backend / Node.js / fintech roles at product companies and startups across India. Remote-friendly.*
+*Open to backend, AI engineering, and Forward Deployed roles at product companies and fintech startups across India. Remote-friendly.*
