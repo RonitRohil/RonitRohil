@@ -32,7 +32,7 @@ Follow the repos below if you want to watch this land.
 
 ```
 Languages   →  JavaScript (Node.js)  ·  Python  ·  TypeScript  ·  SQL
-Backend     →  Express.js  ·  Flask  ·  REST APIs  ·  WebSockets  ·  Microservices
+Backend     →  Express.js  ·  Flask  ·  FastAPI  ·  REST APIs  ·  WebSockets  ·  Microservices
 Databases   →  PostgreSQL  ·  Redis  ·  MongoDB  ·  MySQL
 AI / Agents →  RAG  ·  LangGraph  ·  embeddings  ·  evals  ·  MCP
 Cloud       →  Microsoft Azure (AZ-900)  ·  AWS (CLF-C02)
@@ -45,7 +45,9 @@ Tools       →  Docker  ·  Prisma  ·  Git  ·  PM2  ·  Apache
 
 | Repo | What it is |
 |------|------------|
+| [finance-assistant (Artha)](https://github.com/RonitRohil/finance-assistant) | RAG + tool-calling agent for Indian stock markets — FastAPI · LangChain · ChromaDB · Claude/Ollama · Next.js · Postgres. SSE streaming, evals, encrypted broker sync, JWT/CSRF auth, CI. |
 | [Bank-Statement-Analyzer](https://github.com/RonitRohil/Bank-Statement-Analyzer) | Multi-format bank statement parser with Flask API + React/TypeScript frontend. Extracts transactions, metadata, confidence scores. |
+| [fastapi-boilerplate](https://github.com/RonitRohil/fastapi-boilerplate) | Production-ready FastAPI starter — async Python API scaffold with Docker. |
 | [nodejs-api-boilerplate](https://github.com/RonitRohil/nodejs-api-boilerplate) | Production-ready Node.js API starter — Express + Prisma + Docker + TypeScript. |
 
 ---
